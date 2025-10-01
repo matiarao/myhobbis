@@ -1,0 +1,43 @@
+ * {
+    font-family:'Trebuchet MS';
+ }
+header {
+    text-align:center;
+    padding:15px;
+    background-color:skyblue;
+}
+
+nav {
+    font-size:20px;
+    text-align:center;
+    background-color:pink;
+    padding:5px;
+}
+
+section {
+    width:67%;
+    background-color:aquamarine;
+    padding:15px;
+}
+
+article {
+   text-align: center;
+   background-color:pink;
+   padding: 15px;
+}
+div{
+    display: flex;
+}
+aside {
+    text-align:center;
+     float:right;
+     border:1px solid black;
+     width:50%;
+     background-color: paleturquoise;
+}
+
+footer {
+    text-align:center;
+    background-color:skyblue;
+    padding:15px;
+}
